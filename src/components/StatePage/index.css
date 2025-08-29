@@ -1,0 +1,120 @@
+.herosection{
+    background-color: #161625;
+}
+.topsection{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.Link{
+    text-decoration: none;
+}
+.top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.topright{
+    color:#94A3B8;
+    margin:15px;
+}
+.statename{
+    color:#0EA5E9;
+    background-color: #0284C729;
+    padding:10px;
+    border-radius: 50px;
+    margin-top:35px;
+    margin:15px;
+    text-align: center;
+}
+.udate{
+    color:#CBD5E1;
+    margin-left:30px;
+}
+.red{
+    background-color: #331427;
+    border-radius: 20px;
+    margin:10px;
+    padding:10px;
+}
+.green{
+    background-color: #182829;
+    border-radius: 20px;
+    margin:10px;
+    padding:10px;
+}
+.blue{
+    background-color: #132240;
+    border-radius: 20px;
+    margin:10px;
+    padding:10px;
+}
+.grey{
+    background-color: #212230;
+    border-radius: 20px;
+    margin:10px;
+    padding:10px;
+}
+.districts{
+    color:#94A3B8;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.barchart{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+.heropage{
+    margin-left:50px;
+    margin-right: 50px;
+}
+.listats{
+    width: 69px;
+height: 28px;
+opacity: 1;
+top: 684px;
+left: 150px;
+color:#94A3B8;
+}
+.redc{
+    color:#FF073A;
+}
+.bluec{
+    
+    color:#007BFF;
+}
+.greenc{
+    color:#28A745;
+}
+.greyc{
+    color:#6C757D;
+}
+.district-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns of items */
+  gap: 1rem 2rem; /* row gap, column gap */
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+.district-item {
+  display: grid;
+  grid-template-columns: 80px auto; /* fixed width for count, flexible for name */
+  align-items: center;
+}
+.mleft{
+    margin-left:70px;
+}
+.lg{
+    display: flex;
+    justify-content: center;
+    margin-top:50px;
+    
+}
+.mright{
+    margin-right:120px;
+}
+.mtop{
+    margin-top: 60px;
+}

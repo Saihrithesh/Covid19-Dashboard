@@ -1,0 +1,41 @@
+.question{
+    color:#94A3B8;
+}
+.answer{
+    color:#007BFF;
+}
+.herosection{
+    background-color: #161625;
+    text-align: left;
+    display:flex;   
+    flex-direction: column;
+    justify-content: left;
+    padding:50px;
+    margin-left: 85px;
+    margin-right: 70px;
+}
+.ap{
+    color:#94A3B8;
+    margin:10px;
+}
+*{
+    font-family: "roboto";
+}
+h3{
+    margin:10px;
+}
+.abt{
+    margin:10px;
+}
+@media (max-width:600px){
+    .herosection{
+    background-color: #161625;
+    text-align: left;
+    display:flex;   
+    flex-direction: column;
+    justify-content: left;
+    padding:50px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+}

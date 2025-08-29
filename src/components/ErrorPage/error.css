@@ -1,0 +1,39 @@
+.error{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top:160px;
+}
+.errorp{
+    color:#94A3B8;
+    size:20px;
+    text-align: center;
+    margin:10px;
+}
+button{
+   width: 88px;
+height: 40px;
+border-width: 0px;
+opacity: 1;
+border-radius: 12px;
+padding-top: 12px;
+padding-right: 24px;
+padding-bottom: 12px;
+padding-left: 24px;
+gap: 8px;
+background-color: #2563EB;
+margin:20px;
+}
+.image{
+    width: 308px;
+height: 200px;
+opacity: 1;
+top: 230px;
+left: 496px;
+
+}
+.errorh{
+    margin:10px;
+    font-family: "Roboto";
+}
